@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/color-blue-active.svg" width="15%" alt="blue (selected)">
-  <a href="profile/cards/green.md"><img src="profile/cards/color-green.svg" width="15%" alt="green"></a>
-  <a href="profile/cards/violet.md"><img src="profile/cards/color-violet.svg" width="15%" alt="violet"></a>
-  <a href="profile/cards/rose.md"><img src="profile/cards/color-rose.svg" width="15%" alt="rose"></a>
-  <a href="profile/cards/amber.md"><img src="profile/cards/color-amber.svg" width="15%" alt="amber"></a>
-  <a href="profile/cards/cyan.md"><img src="profile/cards/color-cyan.svg" width="15%" alt="cyan"></a>
+  <img src="profile/cards/color-blue-active.svg" width="26" height="26" title="blue" alt="blue (selected)">
+  <a href="profile/cards/green.md"><img src="profile/cards/color-green.svg" width="26" height="26" title="green" alt="green"></a>
+  <a href="profile/cards/violet.md"><img src="profile/cards/color-violet.svg" width="26" height="26" title="violet" alt="violet"></a>
+  <a href="profile/cards/rose.md"><img src="profile/cards/color-rose.svg" width="26" height="26" title="rose" alt="rose"></a>
+  <a href="profile/cards/amber.md"><img src="profile/cards/color-amber.svg" width="26" height="26" title="amber" alt="amber"></a>
+  <a href="profile/cards/cyan.md"><img src="profile/cards/color-cyan.svg" width="26" height="26" title="cyan" alt="cyan"></a>
 </p>
 
 <p align="center">

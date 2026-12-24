@@ -1,11 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="56" viewBox="0 0 180 56">
-<style>
-@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAPcABAAAAAAB5gAAAOBAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVDYAXBEICoN4gyULFgABNgIkAygEIAWEHAcgDAcbFwbILgacMos3YmRzN3dt6ihGjxSjbb6IOgX//7/f7+fa5z47FxGLDBJRXLKNDskikVKoqr+LWPrZmv2fXf6DY0xIrN7t5DDJ3lyg17OCe7EEiwqs0ocH/LH1UGuEJBZhnVFpjAidEW2dRiii63KW8vVL5cbvhajGf/1fll/4/793+u7/TQ+wJ96JIk2jdz41Jr6vjUVz0FhACe6tmwKLFkiAnTSgSLRh7IIX+CQIJAEAY8SRiDgR8IoEkA0r69tBKwD8BwABr1Ypecf70YKhVnACGrfWIdDjPzJMWKYF4cygBUIQABCfHWVEnCA65QSACraLZEDvZk0hNdIEYEiwVeXP0DMA4B5M0Nif9zvuPxJfBrL759ewmr2DMioicQayyEAV+cYoUhmwtGTMslTEOGKRNAAQAAMOZFEQyKLUBUgRZ6ImCDAzggagGBAeYS9sO+o3wyoB6QoBZwAeQBYgAbaBPSAPkAUAEAvIuJQ9iAoF3qdmpGQmhQuG6b2P/J2v0j7DHLPw+Uqyrdevw8WXL5Fk82m4eL/Q8OJ3Vrb1zC88wWROofNKtpDkgVzWULB5Y4CR2s0RronFN0nb5tO+HNGGDiLeRzdDWNndWdo7stsNbF7/nf+sjf2tO5ud7TS8Qf7sxVm0M21CetZw8UqxT2K+vILP3QDXHpd3kp1AzDaH9qk23/LgvJWcrLNc738G5o9t+7h6czpivtcYG9eQ/vKD6wnB4UEHWFy6nU/LGi5dKEUE0YpKDklLFhH320L6VtZC9mZ62n72QtYBLI462usCN/B+h54/lz4DszLXsbhtxCoKWYuIWAtBq2A1lCAqUSFbPQAMAOu6tOgSGbB+kLaqfzxzrvutVbjvwPvX3e0o9ffJj+eFUPlU06ooAyD8SAJJh+TtUQdkbK2v2qDXgyioVWw0BcBPSgR8hAjwdog7JrrEeY4Bb52C4gngmm8ZlhrX2KTYxU4DsTToxhEFGuVR1UIjBElyIKQK/XOnoQcjCAuGVQ2KYYZxuggwIxFVS0CVkjAwK5sGhBWRoI3AAitFmPE6CSQ2WH8VSZUoVYoUvfPy1CqVtyS0DmdkZ8aQJlkQV45yyxCjpkiX8SOpkj2KtFdAyGM52kyK/CME3NTUEnaUiFyUR6KXJOjrjLLJlSSJEUaJ7FiJOIRF0ga1Jj2BPYaCrdn/pAIk+FzvSxkAAA==) format('woff2')}
-.box{fill:#e9e0f2;stroke:#6534a5}
-text{font-family:JB,monospace;fill:#10243A}
-@media(prefers-color-scheme:dark){
-.box{fill:#301450;stroke:#b479ff}
-text{fill:#E6EDF7}}
-</style>
-<rect class="box" x="2" y="2" width="176" height="52" rx="12" stroke-width="3"/>
-<rect x="17" y="23" width="10" height="10" rx="2" fill="#9572c5"/><rect x="29" y="23" width="10" height="10" rx="2" fill="#6534a5"/><rect x="41" y="23" width="10" height="10" rx="2" fill="#441575"/><text x="65" y="35" font-size="21">Violet</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+<title>Violet</title><rect x="1" y="1" width="24" height="24" rx="7" fill="none" stroke="#7f32e4" stroke-width="2"/><rect x="5" y="5" width="16" height="16" rx="4" fill="#7f32e4"/></svg>

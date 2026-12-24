@@ -1,11 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="56" viewBox="0 0 180 56">
-<style>
-@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAOcABAAAAAABxQAAANBAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVDYAVBEICoNQgxALDgABNgIkAw4EIAWEHAcgDAcbrgXInoexMbPpIbaiyV05L/5AiwfKLvrXvajd2QOoUE5BRuRHBDD6sbKrm/nf33vfIH5YM9Pjh+5/GnQ6s5ShEtahuri4gvrsnULqfPN/Tb2o5wd290mOzvDeUfVmqZGUQVFAI2jdG1jhsHA024GO0DaMXeASThRQBhAEOQGg8HiijnYKMmTY8DQokYU0hRamGZm8oHVrMC4LqqBPLBtn2CUKibtDGhh9PMxjCgOASJHFD/6KUYMA8MZATObtu8i8DW0aAOTC798Tm8Wf0EChICiIqAJBE3kblsc5BCvXYmmkvCDKCGKoACCAiAyqyBdQRYEBgDIKoqyBcJQMJk3JBUvfpBfT8+mJ9IgAxoPQ79PKgzwogwJO4gUgC4iiKAiFYvVytZIW1crnl+Ym05Ips8unXf6u2tG3Bgu3vwstE0muZEqpxa7P0p5v2fnNtD1fh7Drq2T3F+z8soNErdCgUInGlFGU4rqPa5e++WZ2h9bppVxJqcauVxbRKRKMSWbX7WT3TbWPP2URPxmai82ffJ90br2+1fNLywe+Kqfaj+5XmKjXV0+4b1pxyPih0HbNlezPurNxZ63dIUPhKSKHHizgV6yT5m3bfttuc4cd637rHtC6OGSpxY4G9gcAKUpEesjM3YlptfvG0Ram2Yqhm6ZaI93ufWf3O1f1P7o3w/ob/ts3U2oNvV5M8tu+m9rsGg5cL1/3QEuNs86Ls+udh9DWK8GiZjDRKQosjC6OLFBpTLba5dgxdd6wLwIAAbFbtrDlw9rzq/v8X8hk/oafv7p+mnT+9MU/kzaKM+oO5UUQ+HMSlFqod1WWQFh2KP/eIrlxg+xwCPIOKXgg3/O0jIjEdvlCtogX/kpB0M4ziMq5DjL6iU9m20FOLaNsXhuimkAZ1SBcHk/eu4IyTAJlYLIGcDBpCYQ5lISYOM4gCieEgUnIYo2AsiCtKZSMhBAojTSLwmAltG8FTHRMjIza6rkNCnHPCU/uF8NLwzCjwgLOLRgMg3JWMacpCpgY3LjAdAmihpnvNeMYUBKFwBEI4nHiIAZLQCGOw8lhuejpxSRapT5FnA5xw/P0Kyyqv4OkUj5LXLqUCRCUPwmpd7L7AAAA) format('woff2')}
-.box{fill:#f8f5f0;stroke:#ebe2d4}
-text{font-family:JB,monospace;fill:#10243A}
-@media(prefers-color-scheme:dark){
-.box{fill:#1c1608;stroke:#40321a}
-text{fill:#E6EDF7}}
-</style>
-<rect class="box" x="2" y="2" width="176" height="52" rx="12" stroke-width="2"/>
-<rect x="17" y="23" width="10" height="10" rx="2" fill="#c5a272"/><rect x="29" y="23" width="10" height="10" rx="2" fill="#a57634"/><rect x="41" y="23" width="10" height="10" rx="2" fill="#755215"/><text x="65" y="35" font-size="21">Amber</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+<title>Amber</title><rect x="5" y="5" width="16" height="16" rx="4" fill="#e49a32"/></svg>

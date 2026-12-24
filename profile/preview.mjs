@@ -26,13 +26,11 @@ const page = selected => {
     section{padding:16px;width:min(896px,100% - 32px);background:white}
     #dark{background:#0d1117}p{margin:0 0 12px}p:last-child{margin:0}
     img{vertical-align:middle}p{display:flex;justify-content:space-between}
-    p:has(a) a{width:49%}p:has(a:nth-child(4)) a{width:23%}
+    p:has(picture) a{width:49%}p:has(picture):has(a:nth-child(4)) a{width:23%}
     picture{display:contents}a img{width:100%}
-    p:nth-child(2){align-items:center;justify-content:center;gap:1%}
-    p:nth-child(2)>a,p:nth-child(2)>img{width:min(15%,${94/names.length}%)}
+    p:nth-child(2){align-items:center;justify-content:center;gap:5px;flex-wrap:wrap;margin:-4px 0 8px}
+    p:nth-child(2)>a,p:nth-child(2)>img{width:26px}
     p:nth-child(2) a img{display:block}
-    @media(max-width:620px){p:nth-child(2){flex-wrap:wrap;gap:6px}
-      p:nth-child(2)>a,p:nth-child(2)>img{width:30%}}
   </style>
   <nav><a href="#light">Light</a><a href="#dark">Dark</a></nav><main>`+
     ['light','dark'].map(section).join('')+'</main>'

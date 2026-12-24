@@ -27,8 +27,13 @@ for(const file of files){
   const svg=readFileSync(file,'utf8')
   const parser=new SaxesParser({xmlns:true})
   parser.write(svg).close()
-  assert.match(svg,/data:font\/woff2;base64,d09GMg/)
-  if (!svg.includes('class="box"')) assert.match(svg,/prefers-reduced-motion:no-preference/)
+  if (/[/\\]color-[^/\\]+\.svg$/.test(file)) {
+    assert.match(svg,/viewBox="0 0 26 26"/)
+    assert.equal(svg.includes('stroke-width='),file.endsWith('-active.svg'))
+  } else {
+    assert.match(svg,/data:font\/woff2;base64,d09GMg/)
+    assert.match(svg,/prefers-reduced-motion:no-preference/)
+  }
   assert.doesNotMatch(svg,/<script|<image|@import|href=/i)
 }
 assert.equal(shares({a:1,b:1,c:1}).reduce((a,r)=>a+r.pct,0),100)

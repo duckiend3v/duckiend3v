@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="../../README.md"><img src="color-blue.svg" width="15%" alt="blue"></a>
-  <a href="green.md"><img src="color-green.svg" width="15%" alt="green"></a>
-  <a href="violet.md"><img src="color-violet.svg" width="15%" alt="violet"></a>
-  <a href="rose.md"><img src="color-rose.svg" width="15%" alt="rose"></a>
-  <img src="color-amber-active.svg" width="15%" alt="amber (selected)">
-  <a href="cyan.md"><img src="color-cyan.svg" width="15%" alt="cyan"></a>
+  <a href="../../README.md"><img src="color-blue.svg" width="26" height="26" title="blue" alt="blue"></a>
+  <a href="green.md"><img src="color-green.svg" width="26" height="26" title="green" alt="green"></a>
+  <a href="violet.md"><img src="color-violet.svg" width="26" height="26" title="violet" alt="violet"></a>
+  <a href="rose.md"><img src="color-rose.svg" width="26" height="26" title="rose" alt="rose"></a>
+  <img src="color-amber-active.svg" width="26" height="26" title="amber" alt="amber (selected)">
+  <a href="cyan.md"><img src="color-cyan.svg" width="26" height="26" title="cyan" alt="cyan"></a>
 </p>
 
 <p align="center">

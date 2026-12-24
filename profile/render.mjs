@@ -201,21 +201,11 @@ function picture({id,w,href,alt},prefix) {
 }
 for (const name of names) {
   const label=name[0].toUpperCase()+name.slice(1)
-  const face=await subset(font,label,{targetFormat:'woff2'})
   for (const active of [false,true]) {
-    const swatch=cfg.themes.light.slice(-3).map((hex,i)=>
-      `<rect x="${17+i*12}" y="23" width="10" height="10" rx="2" fill="${tint(hex,name)}"/>`).join('')
-    const button=`<svg xmlns="http://www.w3.org/2000/svg" width="180" height="56" viewBox="0 0 180 56">
-<style>
-@font-face{font-family:JB;src:url(data:font/woff2;base64,${face.toString('base64')}) format('woff2')}
-.box{fill:${tint(active?'#E0E8F2':'#F0F4F8',name)};stroke:${tint(active?'#346BA5':'#D4DFEB',name)}}
-text{font-family:JB,monospace;fill:#10243A}
-@media(prefers-color-scheme:dark){
-.box{fill:${tint(active?'#142F50':'#080F1C',name)};stroke:${tint(active?'#79B9FF':'#1A2B40',name)}}
-text{fill:#E6EDF7}}
-</style>
-<rect class="box" x="2" y="2" width="176" height="52" rx="12" stroke-width="${active?3:2}"/>
-${swatch}<text x="65" y="35" font-size="${Math.min(21,170/label.length)}">${label}</text></svg>\n`
+    const color=tint('#3288E4',name)
+    const ring=active?`<rect x="1" y="1" width="24" height="24" rx="7" fill="none" stroke="${color}" stroke-width="2"/>`:''
+    const button=`<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+<title>${label}</title>${ring}<rect x="5" y="5" width="16" height="16" rx="4" fill="${color}"/></svg>\n`
     writeFileSync(`cards/color-${name}${active?'-active':''}.svg`,button)
   }
 }
@@ -226,7 +216,7 @@ for (const selected of names) {
   const buttons=names.map(name=>{
     const url=root?pagePath(name):name===defaultColor?'../../README.md':name+'.md'
     const active=name===selected
-    const img=`<img src="${base}color-${name}${active?'-active':''}.svg" width="${Math.min(15,Math.floor(94/names.length))}%" alt="${name}${active?' (selected)':''}">`
+    const img=`<img src="${base}color-${name}${active?'-active':''}.svg" width="26" height="26" title="${name}" alt="${name}${active?' (selected)':''}">`
     return active?img:`<a href="${url}">${img}</a>`
   })
   const lines=[]
