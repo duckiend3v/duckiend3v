@@ -1,0 +1,32 @@
+{
+  "username": "DUCKIEND3V",
+  "name": "DUC KIEN",
+  "photo": "avatar.jpg",
+  "crop": [14, 0, 390],
+  "role": "Full-stack Developer",
+  "focus": "Web applications, RESTful APIs, automation tools and AI-powered solutions",
+  "location": "THAI BINH, VIETNAM",
+  "about": [
+    ["feat: building full-stack web applications and automation tools", "today"],
+    ["chore: exploring AI agents, API integrations and modern web technologies", "this week"],
+    ["feat: developed BookStay, a hotel booking and management system", "previous project"],
+    ["init: started my software development journey", "2024 (to be confirmed)"]
+  ],
+  "stack": ["PHP", "Laravel", "Python", "JavaScript", "TypeScript", "React", "Node.js", "MySQL", "HTML5", "CSS3", "Bootstrap", "Ant Design", "Vite", "Git", "GitHub", "Swagger"],
+  "projects": [
+    ["AutoSocial", "https://github.com/duckiend3v/AutoSocial", "A social media automation tool for managing accounts and automating repetitive workflows.", "Python", ["Automation", "Social Media", "Desktop App"]],
+    ["AIO-TikAuto", "https://github.com/duckiend3v/AIO-TikAuto", "An all-in-one TikTok automation tool for account management and workflow automation.", "Python", ["TikTok", "Automation", "Desktop App"]],
+    ["Fix Wifi", "https://github.com/duckiend3v/Fix_Wifi", "A lightweight Windows utility for diagnosing network issues and restoring Wi-Fi connectivity.", "Batchfile", ["Windows", "Networking", "Utility"]],
+    ["AutoSocialPhoneFarm", "https://github.com/duckiend3v/Auto-Social-PhoneFarm", "A centralized phone farm automation tool for managing multiple Android devices and social media workflows.", "Python", ["Android", "ADB", "Automation"]]
+  ],
+  "links": [
+    ["GitHub", "https://github.com/DUCKIEND3V"],
+    ["Repositories", "https://github.com/DUCKIEND3V?tab=repositories"],
+    ["Instagram", "https://www.instagram.com/duckienig"],
+    ["Email", "mailto:duckien02.work@gmail.com"]
+  ],
+  "themes": {
+    "light": ["#F0F4F8","#D4DFEB","#10243A","#536B82","#E0E8F2","#B6CCE3","#729BC5","#346BA5","#153E75"],
+    "dark": ["#080F1C","#1A2B40","#E6EDF7","#829AB5","#101E30","#142F50","#1B477A","#2563A8","#4389D9"]
+  }
+}
