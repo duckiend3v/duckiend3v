@@ -3,15 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/color-blue-active.svg" width="26" height="26" title="blue" alt="blue (selected)">
-  <a href="profile/cards/green.md"><img src="profile/cards/color-green.svg" width="26" height="26" title="green" alt="green"></a>
-  <a href="profile/cards/violet.md"><img src="profile/cards/color-violet.svg" width="26" height="26" title="violet" alt="violet"></a>
-  <a href="profile/cards/rose.md"><img src="profile/cards/color-rose.svg" width="26" height="26" title="rose" alt="rose"></a>
-  <a href="profile/cards/amber.md"><img src="profile/cards/color-amber.svg" width="26" height="26" title="amber" alt="amber"></a>
-  <a href="profile/cards/cyan.md"><img src="profile/cards/color-cyan.svg" width="26" height="26" title="cyan" alt="cyan"></a>
-</p>
-
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="git log --graph | feat: building full-stack web applications and automation tools / today | chore: exploring AI agents, API integrations and modern web technologies / this week | feat: developed BookStay, a hotel booking and management system / previous project | init: started my software development journey / 2024 (to be confirmed)"></picture>
 </p>
 

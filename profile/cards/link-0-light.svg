@@ -4,6 +4,16 @@
 @font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAPQABAAAAAAB5QAAAN0AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVDYATBEICoN8gygLFgABNgIkAygEIAWEHAcgDAcbEAbIngNuc3zErk4NScJRpksc8iHZDZ7+92t35v21eYhY5JA0UdWjWei7EBpU6CSiaYguiWx5/29Of4mF2ntXAFa9MgwpV0pfchnKOVQoNKrJsZ5Q44H/cV/3/T8Am9ToBO5ugt0GaeU2cfOeLQlMBXr9X5ZfeOKa+lGivU1sN5rxKIvHkVZNUUAjaItooOcHecAn3W0Yu8Al3I2AFAAgRJQQACMjwZTcI5qYqvVAKQAkAS10PUwsPTq6SaegB7K8WEWgRpKAEZly9MT2GJQrgIGLdWNhSsq7g8RYYhsZdFW3ATrDxbJdKIwARYylLlZ2jAFwbpqQ/Pv/I9pdoa2C6OX7PbRBv0MF2UlpBTnCrCG+cIChIrBwdnMsykcoR2jIAAABoMCBHBICckg1A0yUUm22EEIErSlAxcS38XV8Gu8SFl9CIvkADEAOIApWwRYoAOQAAITQSHDtgfFWl1KelpWdlbNr9e5Okiv3937t9pasW1e2ekHi5qVfu5Zg4ln+eONTvXrnA3OmfcPSbKwYZSi7aWWIjXb7SFfjQJA1QEWTVPWk6hJdYQKeJZZ9NhPc5afXRVrt5KXV03DrLHvtxPK7TtXk/nB8Zwbj+DpcnS/sROLbMY09RKObMRx9ZFlPYvWz2R/bo03a6ixofz/X8tdyzn914m/CIHNirorPCwn/f+6Z3iw6x/PVbHd7tvEwTn796U74PHYdOw8H1qLX0QvoOfyztLlQ8f56GDPT71Xn7snDjbNP7xY+13Z3PSBcmfvP8zsLwnx8FAxdic8LCztHPLjvWG+Q8b7Vet+I7oE2IANhscJ0qRrQA7TdFZjfiIB2BWNNv8d2GAb+M5LuG3h+v7kOCr9f/Lw/Vum2ullhCkDwB7VQ20L8L+lCxLJZ2bbkgjWwDbaUG3ZfKDHgVQBmTdS2MIF1n6PAxElISgw49pWyos4bq9Jssk4LpjFoZ0OKNJiwWqYUgRR5EExHTdgZqMEA1sSmqTJq0xixbd4uYh+DqthFYZxNxBSvjjXF8uraNUFgrLEdA7s4PKKJRUJ8QoKCWu+lVWDpOcHOePsEY5u4UR7EVaPKLNbMMe40MSQk4HqRXgncrWK+f6mFwxratY1CMgQUg8XhIQ4Miprhpfj57SMohmCLzzbWhH+FTv134HOSsDRLJgQQ8fsh7k3KBgAAAA==) format('woff2')}
 text{font-family:JB,monospace;font-variant-ligatures:none}
 @media (prefers-reduced-motion:no-preference){
+[fill="#D4DFEB"]{animation:palette0 72s ease-in-out infinite}
+@keyframes palette0{0%,14.58333%{fill:#D4DFEB}16.66667%,31.25%{fill:#d4ebde}33.33333%,47.91667%{fill:#ded4eb}50%,64.58333%{fill:#ebd4dc}66.66667%,81.25%{fill:#ebe2d4}83.33333%,97.91667%{fill:#d4e8eb}100%{fill:#D4DFEB}}
+[fill="#F0F4F8"]{animation:palette1 72s ease-in-out infinite}
+@keyframes palette1{0%,14.58333%{fill:#F0F4F8}16.66667%,31.25%{fill:#f0f8f3}33.33333%,47.91667%{fill:#f3f0f8}50%,64.58333%{fill:#f8f0f3}66.66667%,81.25%{fill:#f8f5f0}83.33333%,97.91667%{fill:#f0f7f8}100%{fill:#F0F4F8}}
+[fill="#346BA5"]{animation:palette2 72s ease-in-out infinite}
+@keyframes palette2{0%,14.58333%{fill:#346BA5}16.66667%,31.25%{fill:#34a566}33.33333%,47.91667%{fill:#6534a5}50%,64.58333%{fill:#a5345a}66.66667%,81.25%{fill:#a57634}83.33333%,97.91667%{fill:#3498a5}100%{fill:#346BA5}}
+[fill="#10243A"]{animation:palette3 72s ease-in-out infinite}
+@keyframes palette3{0%,14.58333%{fill:#10243A}16.66667%,31.25%{fill:#103a23}33.33333%,47.91667%{fill:#22103a}50%,64.58333%{fill:#3a101e}66.66667%,81.25%{fill:#3a2910}83.33333%,97.91667%{fill:#10353a}100%{fill:#10243A}}
+[stroke="#536B82"]{animation:palette4 72s ease-in-out infinite}
+@keyframes palette4{0%,14.58333%{stroke:#536B82}16.66667%,31.25%{stroke:#538267}33.33333%,47.91667%{stroke:#665382}50%,64.58333%{stroke:#825364}66.66667%,81.25%{stroke:#826d53}83.33333%,97.91667%{stroke:#537e82}100%{stroke:#536B82}}
 g[class]{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite backwards}
 g.flip{animation-name:flip}g.drop{animation-name:drop}g.glow{animation-name:glow}
 @keyframes pop{0%,99%,100%{opacity:0;transform:scale(.25)}2%{opacity:1;transform:scale(1.08)}3%,96%{opacity:1;transform:scale(1)}}
