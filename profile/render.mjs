@@ -5,6 +5,7 @@ import sharp from 'sharp'
 import * as logos from 'simple-icons'
 import subset from 'subset-font'
 import {metrics, shares, streaks} from './metrics.mjs'
+import {names, defaultColor, cardDir, pagePath, tint} from './colors.mjs'
 
 process.chdir(fileURLToPath(new URL('.',import.meta.url)))
 const cfg = JSON.parse(readFileSync('config.json'))
@@ -13,7 +14,7 @@ const font = readFileSync('../node_modules/@fontsource/jetbrains-mono/files/jetb
 const [left,top,width] = cfg.crop
 const pixels = await sharp(cfg.photo).extract({left,top,width,height:width})
   .resize(40,40).greyscale().raw().toBuffer()
-mkdirSync('cards',{recursive:true})
+for (const name of names) mkdirSync('cards/'+cardDir(name),{recursive:true})
 
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const list = (n,f) => Array.from({length:n},(_,i)=>f(i)).join('')
@@ -77,7 +78,14 @@ g.flip{animation-name:flip}g.drop{animation-name:drop}g.glow{animation-name:glow
 ${rect(0,0,w,h,border,24)}${rect(2,2,w-4,h-4,bg,22)}
 ${body}
 </svg>\n`
-    writeFileSync(`cards/${id}-${theme}.svg`,svg)
+    for (const name of names) {
+      const cache = new Map()
+      const themed = svg.replace(/#[0-9a-f]{6}\b/gi, hex=>{
+        if (!cache.has(hex)) cache.set(hex,tint(hex,name))
+        return cache.get(hex)
+      })
+      writeFileSync(`cards/${cardDir(name)}${id}-${theme}.svg`,themed)
+    }
     if (!dark) cards.push({id,w,alt,href})
   }
 
@@ -186,16 +194,49 @@ ${body}
     anim(1550,txt(1244,61,'Everything up-to-date',22,accent,'end')))
 }
 
-function picture({id,w,href,alt}) {
-  const path='profile/cards/'+id
+function picture({id,w,href,alt},prefix) {
+  const path=prefix+id
   const img=`<picture><source media="(prefers-color-scheme: dark)" srcset="${path}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="${path}-light.svg"><img src="${path}-light.svg" width="${w===1280?100:w===630?49:23}%" alt="${esc(alt)}"></picture>`
   return href?`<a href="${esc(href)}">${img}</a>`:img
 }
-const lines=[]
-for(let i=0;i<cards.length;) {
-  const count=cards[i].w===1280?1:cards[i].w===630?2:4
-  lines.push('<p align="center">\n  '+cards.slice(i,i+count).map(picture).join('\n  ')+'\n</p>')
-  i+=count
+for (const name of names) {
+  const label=name[0].toUpperCase()+name.slice(1)
+  const face=await subset(font,label,{targetFormat:'woff2'})
+  for (const active of [false,true]) {
+    const swatch=cfg.themes.light.slice(-3).map((hex,i)=>
+      `<rect x="${17+i*12}" y="23" width="10" height="10" rx="2" fill="${tint(hex,name)}"/>`).join('')
+    const button=`<svg xmlns="http://www.w3.org/2000/svg" width="180" height="56" viewBox="0 0 180 56">
+<style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,${face.toString('base64')}) format('woff2')}
+.box{fill:${tint(active?'#E0E8F2':'#F0F4F8',name)};stroke:${tint(active?'#346BA5':'#D4DFEB',name)}}
+text{font-family:JB,monospace;fill:#10243A}
+@media(prefers-color-scheme:dark){
+.box{fill:${tint(active?'#142F50':'#080F1C',name)};stroke:${tint(active?'#79B9FF':'#1A2B40',name)}}
+text{fill:#E6EDF7}}
+</style>
+<rect class="box" x="2" y="2" width="176" height="52" rx="12" stroke-width="${active?3:2}"/>
+${swatch}<text x="65" y="35" font-size="${Math.min(21,170/label.length)}">${label}</text></svg>\n`
+    writeFileSync(`cards/color-${name}${active?'-active':''}.svg`,button)
+  }
 }
-writeFileSync('../README.md',lines.join('\n\n')+'\n')
-console.log(`Generated ${cards.length*2} cards and README.md`)
+
+for (const selected of names) {
+  const root=selected===defaultColor
+  const base=root?'profile/cards/':''
+  const buttons=names.map(name=>{
+    const url=root?pagePath(name):name===defaultColor?'../../README.md':name+'.md'
+    const active=name===selected
+    const img=`<img src="${base}color-${name}${active?'-active':''}.svg" width="${Math.min(15,Math.floor(94/names.length))}%" alt="${name}${active?' (selected)':''}">`
+    return active?img:`<a href="${url}">${img}</a>`
+  })
+  const lines=[]
+  for(let i=0;i<cards.length;) {
+    const count=cards[i].w===1280?1:cards[i].w===630?2:4
+    const images=cards.slice(i,i+count).map(card=>picture(card,base+cardDir(selected)))
+    lines.push('<p align="center">\n  '+images.join('\n  ')+'\n</p>')
+    if(i===0) lines.push('<p align="center">\n  '+buttons.join('\n  ')+'\n</p>')
+    i+=count
+  }
+  writeFileSync('../'+pagePath(selected),lines.join('\n\n')+'\n')
+}
+console.log(`Generated ${names.length} palettes with ${cards.length*2} cards each`)

@@ -25,6 +25,15 @@
     ["Instagram", "https://www.instagram.com/duckienig"],
     ["Email", "mailto:duckien02.work@gmail.com"]
   ],
+  "defaultColor": "blue",
+  "colors": {
+    "blue": 212,
+    "green": 148,
+    "violet": 267,
+    "rose": 341,
+    "amber": 36,
+    "cyan": 188
+  },
   "themes": {
     "light": ["#F0F4F8","#D4DFEB","#10243A","#536B82","#E0E8F2","#B6CCE3","#729BC5","#346BA5","#153E75"],
     "dark": ["#080F1C","#1A2B40","#E6EDF7","#829AB5","#101E30","#142F50","#1B477A","#2563A8","#4389D9"]
