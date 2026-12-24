@@ -20,12 +20,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="cyan/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cyan/stats-light.svg"><img src="cyan/stats-light.svg" width="49%" alt="Sample data | Commits 648, PRs 38, Issues 15, Stars 76, Repos 24"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="cyan/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cyan/languages-light.svg"><img src="cyan/languages-light.svg" width="49%" alt="Sample data | Languages | Python 38%, PHP 26%, TypeScript 17%, JavaScript 11%, HTML 5%, CSS 3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="cyan/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cyan/stats-light.svg"><img src="cyan/stats-light.svg" width="49%" alt="Commits 28, PRs 12, Issues 0, Stars 2, Repos 13"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="cyan/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cyan/languages-light.svg"><img src="cyan/languages-light.svg" width="49%" alt="Languages | PHP 26%, TypeScript 23%, JavaScript 20%, Python 15%, CSS 7%, Other 9%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="cyan/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cyan/streak-light.svg"><img src="cyan/streak-light.svg" width="100%" alt="Sample data | Contributions 882 Jan 1 - Dec 31 | Current streak 2 Dec 30 - Dec 31 | Longest streak 10 Jan 19 - Jan 28"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="cyan/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cyan/streak-light.svg"><img src="cyan/streak-light.svg" width="100%" alt="Contributions 52 Dec 21 - Dec 24 | Current streak 1 Dec 24 - Dec 24 | Longest streak 3 Sep 9 - Sep 11"></picture>
 </p>
 
 <p align="center">
